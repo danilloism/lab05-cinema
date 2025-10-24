@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Sessões Disponíveis - Sistema de Cinema</title>
+    <link
+      rel="stylesheet"
+      href="style.css"
+    />
+  </head>
+  <body>
+    <nav class="menu">
+      <div class="menu-container">
+        <h1>🎬 Sistema de Cinema</h1>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="cadastro-filmes.html">Cadastro de Filmes</a></li>
+          <li><a href="cadastro-salas.html">Cadastro de Salas</a></li>
+          <li><a href="cadastro-sessoes.html">Cadastro de Sessões</a></li>
+          <li><a href="venda-ingressos.html">Venda de Ingressos</a></li>
+          <li>
+            <a
+              href="sessoes.html"
+              class="active"
+              >Sessões Disponíveis</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <h2>📋 Sessões Disponíveis</h2>
+
+      <div class="filtros">
+        <input
+          type="text"
+          id="filtroBusca"
+          placeholder="Buscar por filme..."
+          class="input-busca"
+        />
+        <select
+          id="filtroData"
+          class="select-filtro"
+        >
+          <option value="">Todas as datas</option>
+        </select>
+      </div>
+
+      <div
+        id="listaSessoesDisponiveis"
+        class="sessoes-grid"
+      ></div>
+      <div
+        id="mensagemVazia"
+        class="mensagem-vazia"
+        style="display: none"
+      >
+        Nenhuma sessão cadastrada ainda.
+      </div>
+    </div>
+
+    <script src="sessoes.js"></script>
+  </body>
+</html>

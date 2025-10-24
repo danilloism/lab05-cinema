@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Cadastro de Filmes - Sistema de Cinema</title>
+    <link
+      rel="stylesheet"
+      href="style.css"
+    />
+  </head>
+  <body>
+    <nav class="menu">
+      <div class="menu-container">
+        <h1>🎬 Sistema de Cinema</h1>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li>
+            <a
+              href="cadastro-filmes.html"
+              class="active"
+              >Cadastro de Filmes</a
+            >
+          </li>
+          <li><a href="cadastro-salas.html">Cadastro de Salas</a></li>
+          <li><a href="cadastro-sessoes.html">Cadastro de Sessões</a></li>
+          <li><a href="venda-ingressos.html">Venda de Ingressos</a></li>
+          <li><a href="sessoes.html">Sessões Disponíveis</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="container">
+      <h2>📽️ Cadastro de Filmes</h2>
+
+      <form
+        id="formFilme"
+        class="form"
+      >
+        <div class="form-group">
+          <label for="titulo">Título:</label>
+          <input
+            type="text"
+            id="titulo"
+            name="titulo"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="descricao">Descrição:</label>
+          <textarea
+            id="descricao"
+            name="descricao"
+            rows="4"
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="genero">Gênero:</label>
+          <select
+            id="genero"
+            name="genero"
+            required
+          >
+            <option value="">Selecione...</option>
+            <option value="Ação">Ação</option>
+            <option value="Aventura">Aventura</option>
+            <option value="Comédia">Comédia</option>
+            <option value="Drama">Drama</option>
+            <option value="Ficção Científica">Ficção Científica</option>
+            <option value="Terror">Terror</option>
+            <option value="Romance">Romance</option>
+            <option value="Suspense">Suspense</option>
+            <option value="Animação">Animação</option>
+            <option value="Documentário">Documentário</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="classificacao">Classificação Indicativa:</label>
+          <select
+            id="classificacao"
+            name="classificacao"
+            required
+          >
+            <option value="">Selecione...</option>
+            <option value="Livre">Livre</option>
+            <option value="10">10 anos</option>
+            <option value="12">12 anos</option>
+            <option value="14">14 anos</option>
+            <option value="16">16 anos</option>
+            <option value="18">18 anos</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="duracao">Duração (minutos):</label>
+          <input
+            type="number"
+            id="duracao"
+            name="duracao"
+            min="1"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="dataEstreia">Data de Estreia:</label>
+          <input
+            type="date"
+            id="dataEstreia"
+            name="dataEstreia"
+            required
+          />
+        </div>
+
+        <button
+          type="submit"
+          class="btn btn-primary"
+        >
+          Salvar Filme
+        </button>
+      </form>
+
+      <div
+        id="mensagem"
+        class="mensagem"
+      ></div>
+
+      <h3>Filmes Cadastrados</h3>
+      <div
+        id="listaFilmes"
+        class="lista"
+      ></div>
+    </div>
+
+    <script src="cadastro-filmes.js"></script>
+  </body>
+</html>
